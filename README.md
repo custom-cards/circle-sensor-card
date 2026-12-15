@@ -1,4 +1,6 @@
 # Circle Sensor Card
+
+[![Open your Home Assistant instance and open this repository in the Marketplace.](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=custom-cards&repository=circle-sensor-card&category=plugin)
 [![hacs_badge](https://img.shields.io/badge/HACS-Default-orange.svg?style=for-the-badge)](https://github.com/custom-components/hacs)
 
 Custom component for lovelace which can be used as a card or an element on a picture-elements card.
@@ -40,6 +42,8 @@ color_stops:
   100: '#D43214' 
 ```
 
+<!-- ha-marketplace:exclude-start -->
+
 ## Installation
 
 ### Step 1
@@ -66,6 +70,8 @@ resources:
 ### Step 3
 
 Add a custom card or custom element in your `ui-lovelace.yaml` using `type: custom:circle-sensor-card`
+
+<!-- ha-marketplace:exclude-end -->
 
 ## Example
 ```yaml
